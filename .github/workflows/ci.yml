@@ -13,5 +13,5 @@ jobs:
       - run: npm run lint
       - run: npm run build:browser
       - run: npm run build:vscode
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: dist, path: dist/ }
