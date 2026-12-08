@@ -14,7 +14,10 @@ jobs:
       - run: npm run build
       - uses: softprops/action-gh-release@v2
         with:
-          files: dist/*
+          files: |
+            dist/*.vsix
+            dist/*.zip
+            dist/*.xpi
           generate_release_notes: true
       # Optional store publishing — runs only when the matching secret is configured.
       - name: Publish to VS Code Marketplace
